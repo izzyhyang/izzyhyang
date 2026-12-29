@@ -17,5 +17,5 @@
 ### 📂 My programs
 
 <a href="https://github.com/izzyhyang/naver-searchad-mcp">
-  <img src="assets/naver-searchad-mcp.png" width="100%" alt="네이버 검색광고 MCP 서버: 도구 66개, 자동 테스트 51개, MIT 라이선스">
+  <img src="assets/naver-searchad-mcp.png" width="100%" alt="네이버 검색광고 MCP 서버: 도구 66개, 자동 테스트 65개, MIT 라이선스">
 </a>
