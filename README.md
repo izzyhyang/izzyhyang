@@ -17,5 +17,5 @@
 </p>
 
 <p>
-  <picture><img src="assets/ireumgam.png" width="100%" alt="이름감: 고객의 속말로 브랜드 이름을 짓는 AI 작명소. 5글자 이하 이름, 제작 중, 비공개"></picture>
+  <picture><img src="assets/ireumgam.png" width="100%" alt="이름감: 고객의 속말로 브랜드 이름을 짓는 AI 작명소. AI 네이밍, 제작 중, 비공개"></picture>
 </p>
